@@ -8,7 +8,7 @@ import { Model, type ModelState } from './Model';
 import { EVENTS } from '../constants';
 import { DocumentIcon } from '@storybook/icons';
 
-export interface PanelProps {
+interface PanelProps {
   active?: boolean;
 }
 

@@ -38,6 +38,7 @@
     "access": "public"
   },
   "scripts": {
+    "knip": "knip",
     "build": "tsdown",
     "build-storybook": "storybook build",
     "build:watch": "pnpm build -- --watch",
@@ -70,7 +71,6 @@
     "oxfmt": "catalog:env",
     "oxlint": "catalog:env",
     "oxlint-tsgolint": "catalog:env",
-    "prompts": "catalog:env",
     "react": "catalog:react",
     "react-dom": "catalog:react",
     "storybook": "catalog:storybook",
