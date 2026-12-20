@@ -8,6 +8,7 @@ export default defineConfig({
   ignorePatterns: [
     'dist',
     'storybook-static',
+    '.storybook',
     'scripts',
     '.github',
     './preview.js',
