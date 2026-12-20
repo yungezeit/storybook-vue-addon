@@ -76,6 +76,7 @@
     "storybook": "catalog:storybook",
     "tsdown": "catalog:env",
     "typescript": "catalog:env",
+    "unrun": "catalog:env",
     "vite": "catalog:env",
     "vue": "catalog:vue",
     "vue-tsc": "catalog:vue",

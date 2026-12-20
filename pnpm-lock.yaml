@@ -36,6 +36,9 @@ catalogs:
     typescript:
       specifier: ^6.0.3
       version: 6.0.3
+    unrun:
+      specifier: ^0.3.1
+      version: 0.3.1
     vite:
       specifier: ^8.4.4
       version: 8.4.4
@@ -149,10 +152,13 @@ importers:
         version: 11.0.7(@types/react@18.3.26)(prettier@3.6.2)(react@18.3.1)
       tsdown:
         specifier: catalog:env
-        version: 0.23.11(@volar/typescript@2.4.34(typescript@6.0.3))(@vue/language-core@3.4.3)(typescript@6.0.3)(vue-tsc@3.4.3(typescript@6.0.3))
+        version: 0.23.11(@volar/typescript@2.4.34(typescript@6.0.3))(@vue/language-core@3.4.3)(typescript@6.0.3)(unrun@0.3.1)(vue-tsc@3.4.3(typescript@6.0.3))
       typescript:
         specifier: catalog:env
         version: 6.0.3
+      unrun:
+        specifier: catalog:env
+        version: 0.3.1
       vite:
         specifier: catalog:env
         version: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
@@ -2912,6 +2918,16 @@ packages:
     resolution: {integrity: sha512-6NCPkv1ClwH+/BGE9QeoTIl09nuiAt0gS28nn1PvYXsGKRwM2TCbFA2QiilmehPDTXIe684k4rZI1yl3A1PCUw==}
     engines: {node: '>=18.12.0'}
 
+  unrun@0.3.1:
+    resolution: {integrity: sha512-onIck/oNnCaytwths1ZVp1LK2Gq2hPoyFhiHebObuUXqR3S0uHuLLaBK8K6mRRgV7Ptip8AnNvaUsgzwWwBZuA==}
+    engines: {node: ^22.13.0 || >=24.0.0}
+    hasBin: true
+    peerDependencies:
+      synckit: ^0.11.11
+    peerDependenciesMeta:
+      synckit:
+        optional: true
+
   url-join@4.0.1:
     resolution: {integrity: sha512-jk1+QP6ZJqyOiuEI9AEWQfju/nB2Pw466kbA0LEZljHwKeMgd9WrAEgEGxjPDD2+TNbbb37rTyhEfrCXfuKXnA==}
 
@@ -5492,7 +5508,7 @@ snapshots:
       typescript: 6.0.3
       yn: 3.1.1
 
-  tsdown@0.23.11(@volar/typescript@2.4.34(typescript@6.0.3))(@vue/language-core@3.4.3)(typescript@6.0.3)(vue-tsc@3.4.3(typescript@6.0.3)):
+  tsdown@0.23.11(@volar/typescript@2.4.34(typescript@6.0.3))(@vue/language-core@3.4.3)(typescript@6.0.3)(unrun@0.3.1)(vue-tsc@3.4.3(typescript@6.0.3)):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -5510,6 +5526,7 @@ snapshots:
       verkit: 0.5.0
     optionalDependencies:
       typescript: 6.0.3
+      unrun: 0.3.1
     transitivePeerDependencies:
       - '@volar/typescript'
       - '@vue/language-core'
@@ -5554,6 +5571,10 @@ snapshots:
       acorn: 8.15.0
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
+
+  unrun@0.3.1:
+    dependencies:
+      rolldown: 1.5.1
 
   url-join@4.0.1: {}
 
