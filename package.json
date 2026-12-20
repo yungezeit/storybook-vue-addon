@@ -3,17 +3,23 @@
   "type": "module",
   "version": "0.0.6",
   "description": "Storybook addon for Vue codebases",
-  "author": "Charles Gruenais",
+  "keywords": [
+    "storybook-addon",
+    "vue",
+    "vue3",
+    "yungezeit"
+  ],
   "license": "MIT",
+  "author": "Charles Gruenais",
   "repository": {
     "type": "git",
     "url": "https://github.com/yungezeit/storybook-vue-addon"
   },
-  "keywords": [
-    "vue3",
-    "vue",
-    "yungezeit",
-    "storybook-addon"
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "*.js",
+    "*.d.ts"
   ],
   "exports": {
     ".": {
@@ -28,33 +34,27 @@
     "./manager": "./dist/manager.js",
     "./package.json": "./package.json"
   },
-  "files": [
-    "dist/**/*",
-    "README.md",
-    "*.js",
-    "*.d.ts"
-  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
-    "prebuild": "node -e \"fs.rmSync('./dist', { recursive: true, force: true })\"",
-    "typecheck": "vue-tsc",
-    "lint": "eslint --cache .",
     "build": "tsup",
+    "build-storybook": "storybook build",
     "build:watch": "pnpm build -- --watch",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "pnpm build:watch \"storybook --quiet\"",
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "prebuild": "node -e \"fs.rmSync('./dist', { recursive: true, force: true })\"",
     "prerelease": "zx scripts/prepublish-checks.js",
     "release": "pnpm build && auto shipit",
+    "start": "pnpm build:watch \"storybook --quiet\"",
     "storybook": "storybook dev -p 6006 --open",
-    "build-storybook": "storybook build"
-  },
-  "peerDependencies": {
-    "storybook": "catalog:storybook"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "vue-tsc"
   },
   "dependencies": {
     "@storybook/icons": "catalog:storybook"
   },
   "devDependencies": {
-    "@biomejs/biome": "catalog:env",
     "@storybook/addon-docs": "catalog:storybook",
     "@storybook/addon-links": "catalog:storybook",
     "@storybook/vue3-vite": "catalog:storybook",
@@ -63,13 +63,12 @@
     "@types/react-dom": "catalog:react",
     "@vitejs/plugin-react": "catalog:react",
     "@vitejs/plugin-vue": "catalog:vue",
-    "@yungezeit/eslint-typescript": "catalog:env",
     "auto": "catalog:env",
     "boxen": "catalog:env",
     "dedent": "catalog:env",
-    "eslint": "catalog:env",
-    "eslint-plugin-storybook": "catalog:env",
-    "prettier": "catalog:env",
+    "oxfmt": "catalog:env",
+    "oxlint": "catalog:env",
+    "oxlint-tsgolint": "catalog:env",
     "prompts": "catalog:env",
     "react": "catalog:react",
     "react-dom": "catalog:react",
@@ -81,8 +80,8 @@
     "vue-tsc": "catalog:vue",
     "zx": "catalog:env"
   },
-  "publishConfig": {
-    "access": "public"
+  "peerDependencies": {
+    "storybook": "catalog:storybook"
   },
   "bundler": {
     "managerEntries": [

@@ -32,7 +32,10 @@ export const Model: React.FC<ModelProps> = memo(function Model({ modifiers, name
       {modifiers.length > 0 && (
         <div>
           {modifiers.map((modifier, i) => (
-            <Badge key={i} status="neutral">
+            <Badge
+              key={i}
+              status="neutral"
+            >
               {modifier}
             </Badge>
           ))}

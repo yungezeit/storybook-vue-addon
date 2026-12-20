@@ -1,18 +1,12 @@
 import type { Options } from 'tsup';
 import { defineConfig } from 'tsup';
 
-const NODE_TARGET = "node22.12";
+const NODE_TARGET = 'node22.12';
 
 export default defineConfig(async (options) => {
-   const packageJson = (
-     await import("./package.json", { with: { type: "json" } })
-   ).default;
+  const packageJson = (await import('./package.json', { with: { type: 'json' } })).default;
   const {
-    bundler: {
-      managerEntries = [],
-      previewEntries = [],
-      nodeEntries = [],
-    },
+    bundler: { managerEntries = [], previewEntries = [], nodeEntries = [] },
   } = packageJson;
 
   const commonConfig: Options = {
@@ -20,7 +14,7 @@ export default defineConfig(async (options) => {
     format: ['esm'],
     treeshake: true,
     clean: options.watch ? false : true,
-    external: ["react", "react-dom", "@storybook/icons"],
+    external: ['react', 'react-dom', '@storybook/icons'],
   };
 
   const configs: Options[] = [];
@@ -29,7 +23,7 @@ export default defineConfig(async (options) => {
     configs.push({
       ...commonConfig,
       entry: managerEntries,
-      target: "esnext",
+      target: 'esnext',
       platform: 'browser',
     });
   }
@@ -38,7 +32,7 @@ export default defineConfig(async (options) => {
     configs.push({
       ...commonConfig,
       entry: previewEntries,
-      target: "esnext",
+      target: 'esnext',
       platform: 'browser',
       dts: true,
     });

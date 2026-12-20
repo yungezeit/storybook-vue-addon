@@ -48,7 +48,10 @@ export const Panel: React.FC<PanelProps> = memo(function MyPanel(props) {
         {modelsState && Object.keys(modelsState).length > 0 ? (
           <Fragment>
             {Object.values(modelsState).map((model) => (
-              <Model key={model.name} {...model} />
+              <Model
+                key={model.name}
+                {...model}
+              />
             ))}
           </Fragment>
         ) : (
