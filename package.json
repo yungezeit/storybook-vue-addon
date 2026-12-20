@@ -1,6 +1,5 @@
 {
   "name": "@yungezeit/storybook-vue-addon",
-  "type": "module",
   "version": "0.0.6",
   "description": "Storybook addon for Vue codebases",
   "keywords": [
@@ -21,6 +20,7 @@
     "*.js",
     "*.d.ts"
   ],
+  "type": "module",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -38,11 +38,11 @@
     "access": "public"
   },
   "scripts": {
-    "knip": "knip",
     "build": "tsdown",
     "build-storybook": "storybook build",
     "build:watch": "pnpm build -- --watch",
     "format": "oxfmt",
+    "knip": "knip",
     "lint": "oxlint",
     "prebuild": "node -e \"fs.rmSync('./dist', { recursive: true, force: true })\"",
     "prerelease": "zx scripts/prepublish-checks.js",
@@ -50,7 +50,7 @@
     "start": "pnpm build:watch \"storybook --quiet\"",
     "storybook": "storybook dev -p 6006 --open",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "typecheck": "vue-tsc"
+    "typecheck": "vue-tsc -p tsconfig.addon.json"
   },
   "dependencies": {
     "@storybook/icons": "catalog:storybook"

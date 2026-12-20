@@ -6,7 +6,7 @@ const NODE_TARGET = 'node22.12';
 export default defineConfig(async (options) => {
   const packageJson = (await import('./package.json', { with: { type: 'json' } })).default;
   const {
-    bundler: { managerEntries, previewEntries, nodeEntries},
+    bundler: { managerEntries, previewEntries, nodeEntries },
   } = packageJson;
 
   const commonConfig: UserConfig = {
@@ -15,7 +15,7 @@ export default defineConfig(async (options) => {
     clean: options.watch ? false : true,
     deps: {
       neverBundle: ['react', 'react-dom', '@storybook/icons'],
-    }
+    },
   };
 
   const configs: UserConfig[] = [];

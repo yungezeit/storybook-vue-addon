@@ -1,8 +1,7 @@
 import { definePreview } from '@storybook/vue3-vite';
 import addonDocs from '@storybook/addon-docs';
 
-// @ts-expect-error Built file.
-import addon from '../dist/index.js';
+import addon from '@yungezeit/storybook-vue-addon';
 
 import './style.css';
 
