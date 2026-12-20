@@ -1,8 +1,12 @@
-import type { Preview } from '@storybook/vue3-vite';
+import { definePreview } from '@storybook/vue3-vite';
+import addonDocs from '@storybook/addon-docs';
+
+import addon from '../dist/index.js';
 
 import './style.css';
 
-const preview: Preview = {
+const preview = definePreview({
+  addons: [addonDocs(), addon()],
   parameters: {
     controls: {
       matchers: {
@@ -14,6 +18,6 @@ const preview: Preview = {
   initialGlobals: {
     background: { value: 'light' },
   },
-};
+});
 
 export default preview;

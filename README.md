@@ -22,20 +22,28 @@ bun add -D @yungezeit/storybook-vue-addon
 
 ## Usage
 
-Register it as an addon in `.storybook/main.(js|ts)`.
+Register it in `.storybook/main.(js|ts)` and `.storybook/preview.(js|ts)`.
 
 ```js
-import type { StorybookConfig } from '@storybook/vue3-vite';
+import { defineMain } from '@storybook/vue3-vite/node';
 
-const config: StorybookConfig = {
+export default defineMain({
   // …
   addons: [
     // … your other addons
     '@yungezeit/storybook-vue-addon', // 👈 register the addon here
   ],
-};
+});
+```
 
-export default config;
+```js
+import { definePreview } from '@storybook/vue3-vite';
+import vueAddon from '@yungezeit/storybook-vue-addon';
+
+export default definePreview({
+  // …
+  addons: [vueAddon()], // 👈 register addon preview annotations
+});
 ```
 
 ## Features

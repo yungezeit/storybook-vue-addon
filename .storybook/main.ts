@@ -1,14 +1,10 @@
-import type { StorybookConfig } from "@storybook/vue3-vite";
+import { defineMain } from '@storybook/vue3-vite/node';
 import vue from '@vitejs/plugin-vue'
 
-const config: StorybookConfig = {
+const config = defineMain({
   stories: ["../src/**/*.mdx", "../src/**/*.stories.@(js|jsx|ts|tsx)"],
   addons: ["@storybook/addon-links", import.meta.resolve("./local-preset.ts"), "@storybook/addon-docs"],
-
-  framework: {
-    name: "@storybook/vue3-vite",
-    options: {},
-  },
+  framework: '@storybook/vue3-vite',
 
   async viteFinal(config) {
     const { mergeConfig } = await import('vite');
@@ -19,5 +15,5 @@ const config: StorybookConfig = {
       },
     });
   }
-};
+});
 export default config;

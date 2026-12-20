@@ -1,16 +1,10 @@
 import type { DefineComponent } from 'vue';
 import type { Args, DecoratorFunction } from 'storybook/internal/types';
-import { useChannel } from 'storybook/internal/preview-api';
+import { useChannel } from 'storybook/preview-api';
 
 import { EVENTS } from './constants';
+import type { ComponentModel } from './types';
 import type { ModelsState } from './components/Panel';
-
-export interface ComponentModel {
-  /** Model name. */
-  name: string;
-  /** Model modifiers. */
-  modifiers: string[];
-}
 
 export const withModelValue: DecoratorFunction = (storyFn, context) => {
   const component = context.component as DefineComponent;

@@ -1,7 +1,7 @@
 import type { Options } from 'tsup';
 import { defineConfig } from 'tsup';
 
-const NODE_TARGET = "node20.19";
+const NODE_TARGET = "node22.12";
 
 export default defineConfig(async (options) => {
    const packageJson = (

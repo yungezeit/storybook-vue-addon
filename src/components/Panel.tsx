@@ -2,7 +2,7 @@ import React, { Fragment, memo, useState } from 'react';
 import { Code, EmptyTabContent, Link } from 'storybook/internal/components';
 
 import { useChannel } from 'storybook/manager-api';
-import { styled } from 'storybook/theming';
+import { styled } from 'storybook/theming/emotion';
 
 import { Model, type ModelState } from './Model';
 import { EVENTS } from '../constants';

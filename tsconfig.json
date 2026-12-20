@@ -17,7 +17,6 @@
     "noImplicitOverride": true,
     "noImplicitAny": true,
     "lib": ["esnext", "dom", "dom.iterable"],
-    "baseUrl": ".",
     "rootDir": "."
   },
   "exclude": ["dist", ".storybook/local-preset.ts"],
