@@ -1,5 +1,5 @@
-import type { Options } from 'tsup';
-import { defineConfig } from 'tsup';
+import { defineConfig } from 'tsdown';
+import type { UserConfig } from 'tsdown';
 
 const NODE_TARGET = 'node22.12';
 
@@ -9,15 +9,16 @@ export default defineConfig(async (options) => {
     bundler: { managerEntries = [], previewEntries = [], nodeEntries = [] },
   } = packageJson;
 
-  const commonConfig: Options = {
-    splitting: true,
+  const commonConfig: UserConfig = {
     format: ['esm'],
     treeshake: true,
     clean: options.watch ? false : true,
-    external: ['react', 'react-dom', '@storybook/icons'],
+    deps: {
+      neverBundle: ['react', 'react-dom', '@storybook/icons'],
+    }
   };
 
-  const configs: Options[] = [];
+  const configs: UserConfig[] = [];
 
   if (managerEntries.length) {
     configs.push({

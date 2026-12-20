@@ -30,7 +30,7 @@
       "types": "./dist/preview.d.ts",
       "default": "./dist/preview.js"
     },
-    "./preset": "./dist/preset.js",
+    "./preset": "./dist/preset.mjs",
     "./manager": "./dist/manager.js",
     "./package.json": "./package.json"
   },
@@ -38,7 +38,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsup",
+    "build": "tsdown",
     "build-storybook": "storybook build",
     "build:watch": "pnpm build -- --watch",
     "format": "oxfmt",
@@ -66,6 +66,7 @@
     "auto": "catalog:env",
     "boxen": "catalog:env",
     "dedent": "catalog:env",
+    "knip": "catalog:env",
     "oxfmt": "catalog:env",
     "oxlint": "catalog:env",
     "oxlint-tsgolint": "catalog:env",
@@ -73,7 +74,7 @@
     "react": "catalog:react",
     "react-dom": "catalog:react",
     "storybook": "catalog:storybook",
-    "tsup": "catalog:env",
+    "tsdown": "catalog:env",
     "typescript": "catalog:env",
     "vite": "catalog:env",
     "vue": "catalog:vue",

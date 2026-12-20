@@ -3,34 +3,35 @@ allowBuilds:
 
 catalogs:
   env:
-    '@types/node': ^24.10.0
-    auto: ^11.1.1
-    boxen: ^8.0.1
-    dedent: ^1.5.1
+    '@types/node': ^26.6.12
+    auto: ^11.3.6
+    boxen: ^9.0.0
+    dedent: ^1.7.2
+    knip: ^6.57.0
     oxfmt: ^0.83.0
     oxlint: ^1.98.0
     oxlint-tsgolint: ^7.1.2000
     prompts: ^2.4.2
-    tsup: ^8.2.4
-    typescript: ^5.9.0
-    vite: ^7.1.12
+    tsdown: ^0.23.11
+    typescript: ^6.0.3
+    vite: ^8.4.4
     zx: ^8.8.5
 
   vue:
-    '@vitejs/plugin-vue': ^5.2.1
-    vue: ^3.5.13
-    vue-tsc: ^3.1.3
+    '@vitejs/plugin-vue': ^6.1.2
+    vue: ^3.5.48
+    vue-tsc: ^3.4.3
 
   react:
     react: ^18.2.0
     react-dom: ^18.2.0
     '@types/react': ^18.2.65
     '@types/react-dom': ^18.2.21
-    '@vitejs/plugin-react': ^4.7.0
+    '@vitejs/plugin-react': ^6.3.1
 
   storybook:
     storybook: ^11.0.0
-    '@storybook/icons': ^1.2.10
+    '@storybook/icons': ^2.2.0
     '@storybook/addon-docs': ^11.0.0
     '@storybook/addon-links': ^11.0.0
     '@storybook/vue3-vite': ^11.0.0
