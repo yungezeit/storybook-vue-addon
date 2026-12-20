@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "esModuleInterop": true,
     "skipLibCheck": true,
     "target": "esnext",
     "allowJs": true,
@@ -17,8 +16,8 @@
     "noImplicitOverride": true,
     "noImplicitAny": true,
     "lib": ["esnext", "dom", "dom.iterable"],
-    "rootDir": "."
+    "types": ["node", "vite/client"]
   },
   "exclude": ["dist", ".storybook/local-preset.ts"],
-  "include": ["src/**/*", "vite.config.ts", "tsup.config.ts", ".storybook/**/*"]
+  "include": ["src/**/*", "vite.config.ts", "tsdown.config.ts", ".storybook/**/*"]
 }
