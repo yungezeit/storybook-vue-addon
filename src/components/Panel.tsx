@@ -2,13 +2,13 @@ import React, { Fragment, memo, useState } from 'react';
 import { Code, EmptyTabContent, Link } from 'storybook/internal/components';
 
 import { useChannel } from 'storybook/manager-api';
-import { styled } from 'storybook/theming';
+import { styled } from 'storybook/theming/emotion';
 
 import { Model, type ModelState } from './Model';
 import { EVENTS } from '../constants';
 import { DocumentIcon } from '@storybook/icons';
 
-export interface PanelProps {
+interface PanelProps {
   active?: boolean;
 }
 
@@ -48,7 +48,10 @@ export const Panel: React.FC<PanelProps> = memo(function MyPanel(props) {
         {modelsState && Object.keys(modelsState).length > 0 ? (
           <Fragment>
             {Object.values(modelsState).map((model) => (
-              <Model key={model.name} {...model} />
+              <Model
+                key={model.name}
+                {...model}
+              />
             ))}
           </Fragment>
         ) : (

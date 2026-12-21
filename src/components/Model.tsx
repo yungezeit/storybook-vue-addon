@@ -1,7 +1,7 @@
 import React, { memo } from 'react';
-import type { ComponentModel } from 'src/withModelValue';
+import type { ComponentModel } from '../types';
 import { Badge, SyntaxHighlighter } from 'storybook/internal/components';
-import { styled, useTheme } from 'storybook/theming';
+import { styled, useTheme } from 'storybook/theming/emotion';
 
 export interface ModelState extends ComponentModel {
   /** Model value. */
@@ -32,7 +32,10 @@ export const Model: React.FC<ModelProps> = memo(function Model({ modifiers, name
       {modifiers.length > 0 && (
         <div>
           {modifiers.map((modifier, i) => (
-            <Badge key={i} status="neutral">
+            <Badge
+              key={i}
+              status="neutral"
+            >
               {modifier}
             </Badge>
           ))}

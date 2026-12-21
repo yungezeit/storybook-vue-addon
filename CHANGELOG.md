@@ -17,7 +17,8 @@
 
 #### 🐛 Bug Fix
 
-- chore: upgrade to storybook 10.x.x [#3](https://github.com/yungezeit/storybook-vue-addon/pull/3) ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- chore: upgrade to storybook 10.x.x [#3](https://github.com/yungezeit/storybook-vue-addon/pull/3)
+  ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
 
 #### Authors: 1
 
@@ -41,7 +42,8 @@
 
 #### ⚠️ Pushed to `main`
 
-- fix: handle components that do not declare emits ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- fix: handle components that do not declare emits
+  ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
 
 #### Authors: 1
 
@@ -53,7 +55,8 @@
 
 #### ⚠️ Pushed to `main`
 
-- fix: remove test manager styles from build ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- fix: remove test manager styles from build
+  ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
 - Cleanup CHANGELOG.md ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
 
 #### Authors: 1

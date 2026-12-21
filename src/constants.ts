@@ -1,4 +1,4 @@
-export const ADDON_ID = "yungezeit-storybook-vue-addon";
+export const ADDON_ID = 'yungezeit-storybook-vue-addon';
 export const TOOL_ID = `${ADDON_ID}/tool`;
 export const PANEL_ID = `${ADDON_ID}/panel`;
 export const KEY = `yungezeit-storybook-vue-addon`;

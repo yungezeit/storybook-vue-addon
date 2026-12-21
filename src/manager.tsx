@@ -12,7 +12,14 @@ addons.register(ADDON_ID, (api) => {
     match: ({ viewMode }) => !!viewMode?.match(/^(story)$/),
     render: () => {
       const documentationUrl = useParameter<string | undefined>('documentationUrl', undefined);
-      return documentationUrl && <Tool api={api} url={documentationUrl} />;
+      return (
+        documentationUrl && (
+          <Tool
+            api={api}
+            url={documentationUrl}
+          />
+        )
+      );
     },
   });
 

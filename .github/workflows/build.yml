@@ -5,10 +5,12 @@ on: [push]
 jobs:
   lint:
     runs-on: ubuntu-latest
-    if: "!contains(github.event.head_commit.message, 'ci skip') && !contains(github.event.head_commit.message, 'skip ci')"
+    if:
+      "!contains(github.event.head_commit.message, 'ci skip') &&
+      !contains(github.event.head_commit.message, 'skip ci')"
     strategy:
       matrix:
-        node-version: [20.19, 22.12]
+        node-version: [24.22]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,10 +35,12 @@ jobs:
         run: pnpm lint
   typecheck:
     runs-on: ubuntu-latest
-    if: "!contains(github.event.head_commit.message, 'ci skip') && !contains(github.event.head_commit.message, 'skip ci')"
+    if:
+      "!contains(github.event.head_commit.message, 'ci skip') &&
+      !contains(github.event.head_commit.message, 'skip ci')"
     strategy:
       matrix:
-        node-version: [20.19, 22.12]
+        node-version: [24.22]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -62,10 +66,12 @@ jobs:
 
   build:
     runs-on: ubuntu-latest
-    if: "!contains(github.event.head_commit.message, 'ci skip') && !contains(github.event.head_commit.message, 'skip ci')"
+    if:
+      "!contains(github.event.head_commit.message, 'ci skip') &&
+      !contains(github.event.head_commit.message, 'skip ci')"
     strategy:
       matrix:
-        node-version: [20.19, 22.12]
+        node-version: [24.22]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
