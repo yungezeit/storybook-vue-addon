@@ -1,3 +1,20 @@
+# v0.0.7 (Mon Dec 21 2026)
+
+#### 🐛 Bug Fix
+
+- chore: upgrade to storybook 11 [#5](https://github.com/yungezeit/storybook-vue-addon/pull/5) ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+#### ⚠️ Pushed to `main`
+
+- chore: update pnpm ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- chore: update release workflow ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+#### Authors: 1
+
+- n028 ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+---
+
 # v0.0.6 (Sun Nov 30 2025)
 
 #### ⚠️ Pushed to `main`
