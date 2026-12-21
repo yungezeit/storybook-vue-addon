@@ -5,7 +5,10 @@ on: [push]
 jobs:
   release:
     runs-on: ubuntu-latest
-    if: "!contains(github.event.head_commit.message, 'ci skip') && !contains(github.event.head_commit.message, 'skip ci') && github.repository != 'storybookjs/addon-kit'"
+    if:
+      "!contains(github.event.head_commit.message, 'ci skip') &&
+      !contains(github.event.head_commit.message, 'skip ci') && github.repository !=
+      'storybookjs/addon-kit'"
     permissions:
       contents: write # let `auto shipit` push tags/commits and create GitHub releases
       issues: write # let `auto shipit` label and comment on released PRs/issues
@@ -20,6 +23,8 @@ jobs:
 
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: 12.30.1
 
       - name: Use Node.js 24.x
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
