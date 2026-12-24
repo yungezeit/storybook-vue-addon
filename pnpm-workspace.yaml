@@ -3,6 +3,7 @@ allowBuilds:
 
 catalogs:
   env:
+    '@auto-it/exec': ^11.3.6
     '@types/node': ^26.6.12
     auto: ^11.3.6
     boxen: ^9.0.0
