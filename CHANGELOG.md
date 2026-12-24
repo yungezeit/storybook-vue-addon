@@ -1,3 +1,16 @@
+# v0.0.8 (Mon Dec 21 2026)
+
+#### ⚠️ Pushed to `main`
+
+- Merge branch 'main' of github.com:yungezeit/storybook-vue-addon ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- chore: update pnpm ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+#### Authors: 1
+
+- n028 ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+---
+
 # v0.0.7 (Mon Dec 21 2026)
 
 #### 🐛 Bug Fix
