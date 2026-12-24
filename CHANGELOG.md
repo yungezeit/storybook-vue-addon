@@ -1,3 +1,16 @@
+# v0.0.10 (Thu Dec 24 2026)
+
+#### ⚠️ Pushed to `main`
+
+- Merge branch 'main' of github.com:yungezeit/storybook-vue-addon ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- chore: package resolution when publishing (1) ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+#### Authors: 1
+
+- n028 ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+---
+
 # v0.0.9 (Thu Dec 24 2026)
 
 #### ⚠️ Pushed to `main`
