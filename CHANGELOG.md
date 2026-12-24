@@ -1,3 +1,16 @@
+# v0.0.9 (Thu Dec 24 2026)
+
+#### ⚠️ Pushed to `main`
+
+- Merge branch 'main' of github.com:yungezeit/storybook-vue-addon ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+- chore: bundle storybook/icons ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+#### Authors: 1
+
+- n028 ([@Dschungelabenteuer](https://github.com/Dschungelabenteuer))
+
+---
+
 # v0.0.8 (Mon Dec 21 2026)
 
 #### ⚠️ Pushed to `main`

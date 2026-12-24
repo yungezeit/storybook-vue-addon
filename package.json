@@ -1,6 +1,6 @@
 {
   "name": "@yungezeit/storybook-vue-addon",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Storybook addon for Vue codebases",
   "keywords": [
     "storybook-addon",
