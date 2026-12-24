@@ -87,6 +87,7 @@
     "storybook": "^2.2.0"
   },
   "auto": {
+    "name": "Charles Gruenais",
     "plugins": [
       [
         "exec",

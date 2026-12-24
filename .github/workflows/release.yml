@@ -36,6 +36,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install
 
+      - name: Configure Git author
+        run: |
+          git config user.name "Charles Gruenais"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
       - name: Create Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
