@@ -83,7 +83,7 @@
     "zx": "catalog:env"
   },
   "peerDependencies": {
-    "storybook": "catalog:storybook"
+    "storybook": "^2.2.0"
   },
   "packageManager": "pnpm@12.30.1",
   "bundler": {

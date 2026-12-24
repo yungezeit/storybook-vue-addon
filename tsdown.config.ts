@@ -15,7 +15,7 @@ export default defineConfig(async (options) => {
     clean: options.watch ? false : true,
     dts: { tsc: { build: true } },
     deps: {
-      neverBundle: ['react', 'react-dom', '@storybook/icons'],
+      neverBundle: ['react', 'react-dom'],
     },
   };
 
